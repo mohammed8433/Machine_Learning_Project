@@ -81,20 +81,6 @@ Open your browser and navigate to **`http://127.0.0.1:5000`**.
 
 ---
 
-## 📈 Model Performance
-
-> *Update this table with your exact evaluation metrics from `ml_pipeline.py`:*
-
-| Metric | Score |
-| :--- | :---: |
-| **Accuracy** | `XX.X%` |
-| **ROC-AUC** | `0.XXXX` |
-| **Precision (Spam)** | `0.XX` |
-| **Recall (Spam)** | `0.XX` |
-| **F1-Score (Spam)** | `0.XX` |
-
----
-
 ## 🛠️ Tech Stack
 
 * **Machine Learning & Data:** Python, Scikit-Learn, Pandas, NumPy, Joblib
